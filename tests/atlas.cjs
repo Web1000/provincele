@@ -9,6 +9,16 @@ for (const file of ["data/provinces", "data/trivia", "data/languages", "data/his
 }
 vm.runInContext(`{
   assert.equal(byId.size,34);
+  const fresh = emptyGame(daily.id);
+  assert.deepEqual(restoreGame({targetId:daily.id}, daily.id), fresh);
+  assert.equal(restoreGame({targetId:"obsolete"}), null);
+  const solved = {...fresh, guesses:[daily.id], stage:"capital"};
+  const valid = {...solved, rounds:{capital:{tasks:{name:{tries:1,status:"correct"}},step:1}}};
+  assert.deepEqual(restoreGame(valid),valid);
+  assert.deepEqual(restoreGame({...solved, rounds:{capital:{step:1}}}),solved);
+  assert.equal(restoreGame({...solved, stage:"retired"}).stage,"outline");
+  assert.deepEqual(restoreGame({...fresh, guesses:["obsolete"], stage:"summary"}),fresh);
+  assert.deepEqual(restoreGame({...fresh, targetId:"obsolete"}, daily.id), fresh);
   let count=0;
   for(const r of regions) {
     const d=trivia[r.id];
