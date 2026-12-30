@@ -95,7 +95,15 @@ function dailyDate(now = new Date()) {
 function dailyPuzzle(now = new Date()) {
   const day = Math.round((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - anchor) / 86400000);
   const order = ["sichuan", ...shuffled(regions.map(region => region.id).filter(id => id !== "sichuan"), "Provincele first atlas")];
-  return { date: dailyDate(now), day, id: order[((day % order.length) + order.length) % order.length] };
+  // Preserve the first two published cycles. Swap only the first two entries
+  // on a boundary collision so the previous cycle's last pick is always stable.
+  const cycle = Math.floor(day / order.length);
+  const atlas = n => n < 2 ? order : shuffled(order, "Provincele atlas " + n);
+  const picks = atlas(cycle);
+  if (cycle >= 2 && picks[0] === atlas(cycle - 1).at(-1)) {
+    [picks[0], picks[1]] = [picks[1], picks[0]];
+  }
+  return { date: dailyDate(now), day, id: picks[((day % picks.length) + picks.length) % picks.length] };
 }
 
 function emptyGame(targetId) {
