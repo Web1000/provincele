@@ -110,10 +110,32 @@ function emptyGame(targetId) {
   return { targetId, guesses: [], stage: "outline", rounds: {} };
 }
 
+// Preserve usable progress when an older or incomplete save reaches this build.
+function restoreGame(saved, expectedId) {
+  const target = expectedId ?? saved?.targetId;
+  if (!byId.has(target)) return null;
+  const game = emptyGame(target);
+  if (saved?.targetId !== target || !Array.isArray(saved.guesses)) return game;
+  for (const id of saved.guesses) {
+    if (!byId.has(id) || game.guesses.includes(id)) continue;
+    game.guesses.push(id);
+    if (id === target || game.guesses.length === 6) break;
+  }
+  if (!game.guesses.includes(target) && game.guesses.length < 6) return game;
+  if (stages.some(([key]) => key === saved.stage)) game.stage = saved.stage;
+  const record = value => value && typeof value === "object" && !Array.isArray(value);
+  for (const [key] of stages.slice(1, -1)) {
+    const round = saved.rounds?.[key];
+    if (!record(round?.tasks) || !Object.values(round.tasks).every(record)) continue;
+    if (round.step != null && (!Number.isSafeInteger(round.step) || round.step < 0)) continue;
+    game.rounds[key] = round;
+  }
+  return game;
+}
+
 let daily = dailyPuzzle();
-let dailyGame = read("day." + daily.date, null);
-if (dailyGame?.targetId !== daily.id) dailyGame = emptyGame(daily.id);
-let practiceGame = read("practice", null);
+let dailyGame = restoreGame(read("day." + daily.date, null), daily.id);
+let practiceGame = restoreGame(read("practice", null));
 let mode = "daily";
 let settings = read("settings", { unit: "km", difficulty: "outline" });
 
@@ -487,7 +509,7 @@ dialog.addEventListener("click", event => { if (event.target === dialog) dialog.
 setInterval(() => {
   if (daily.date !== dailyDate()) {
     daily = dailyPuzzle();
-    dailyGame = read("day." + daily.date, emptyGame(daily.id));
+    dailyGame = restoreGame(read("day." + daily.date, null), daily.id);
     if (mode === "daily") render();
   }
   const countdown = $("#countdown");
