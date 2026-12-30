@@ -95,17 +95,47 @@ function dailyDate(now = new Date()) {
 function dailyPuzzle(now = new Date()) {
   const day = Math.round((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - anchor) / 86400000);
   const order = ["sichuan", ...shuffled(regions.map(region => region.id).filter(id => id !== "sichuan"), "Provincele first atlas")];
-  return { date: dailyDate(now), day, id: order[((day % order.length) + order.length) % order.length] };
+  // Preserve the first two published cycles. Swap only the first two entries
+  // on a boundary collision so the previous cycle's last pick is always stable.
+  const cycle = Math.floor(day / order.length);
+  const atlas = n => n < 2 ? order : shuffled(order, "Provincele atlas " + n);
+  const picks = atlas(cycle);
+  if (cycle >= 2 && picks[0] === atlas(cycle - 1).at(-1)) {
+    [picks[0], picks[1]] = [picks[1], picks[0]];
+  }
+  return { date: dailyDate(now), day, id: picks[((day % picks.length) + picks.length) % picks.length] };
 }
 
 function emptyGame(targetId) {
   return { targetId, guesses: [], stage: "outline", rounds: {} };
 }
 
+// Preserve usable progress when an older or incomplete save reaches this build.
+function restoreGame(saved, expectedId) {
+  const target = expectedId ?? saved?.targetId;
+  if (!byId.has(target)) return null;
+  const game = emptyGame(target);
+  if (saved?.targetId !== target || !Array.isArray(saved.guesses)) return game;
+  for (const id of saved.guesses) {
+    if (!byId.has(id) || game.guesses.includes(id)) continue;
+    game.guesses.push(id);
+    if (id === target || game.guesses.length === 6) break;
+  }
+  if (!game.guesses.includes(target) && game.guesses.length < 6) return game;
+  if (stages.some(([key]) => key === saved.stage)) game.stage = saved.stage;
+  const record = value => value && typeof value === "object" && !Array.isArray(value);
+  for (const [key] of stages.slice(1, -1)) {
+    const round = saved.rounds?.[key];
+    if (!record(round?.tasks) || !Object.values(round.tasks).every(record)) continue;
+    if (round.step != null && (!Number.isSafeInteger(round.step) || round.step < 0)) continue;
+    game.rounds[key] = round;
+  }
+  return game;
+}
+
 let daily = dailyPuzzle();
-let dailyGame = read("day." + daily.date, null);
-if (dailyGame?.targetId !== daily.id) dailyGame = emptyGame(daily.id);
-let practiceGame = read("practice", null);
+let dailyGame = restoreGame(read("day." + daily.date, null), daily.id);
+let practiceGame = restoreGame(read("practice", null));
 let mode = "daily";
 let settings = read("settings", { unit: "km", difficulty: "outline" });
 
@@ -479,7 +509,7 @@ dialog.addEventListener("click", event => { if (event.target === dialog) dialog.
 setInterval(() => {
   if (daily.date !== dailyDate()) {
     daily = dailyPuzzle();
-    dailyGame = read("day." + daily.date, emptyGame(daily.id));
+    dailyGame = restoreGame(read("day." + daily.date, null), daily.id);
     if (mode === "daily") render();
   }
   const countdown = $("#countdown");
