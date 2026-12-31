@@ -1,0 +1,398 @@
+﻿THIRD-PARTY NOTICES - PROVINCELE
+
+This file covers third-party material shipped with Provincele. It does not
+license Provincele's own code, text or artwork. Each item below stays under its
+own terms. A credit does not imply endorsement.
+
+
+1. PHOTOGRAPHS
+
+All 34 files are in assets/landmarks/. Each is the 500-pixel-wide JPEG
+produced by Wikimedia Commons from the linked file. Provincele made no further
+change to the image files. The game may crop the display to fit the screen.
+
+The Creative Commons licenses and CC0 state that the works are offered as-is,
+without warranties, to the extent stated in each license or dedication.
+See the linked terms. Adaptations of ShareAlike photos must be
+shared under the license terms that apply to that photo.
+
+Mount Huangshan (anhui.jpg)
+  Title: Huangshan pic 4.jpg
+  Credit: Chi King
+  Source: https://commons.wikimedia.org/wiki/File:Huangshan_pic_4.jpg
+  Original page: https://www.flickr.com/photos/davelau/1017417967/
+  License: Creative Commons Attribution 2.0 Generic
+  https://creativecommons.org/licenses/by/2.0/
+  Changes: resized to 500 px wide by Wikimedia Commons
+
+Forbidden City (beijing.jpg)
+  Title: The Forbidden City - View from Coal Hill.jpg
+  Credit: Pixelflake
+  Source: https://commons.wikimedia.org/wiki/File:The_Forbidden_City_-_View_from_Coal_Hill.jpg
+  Notice embedded in file: CC BY-SA 3.0
+  License: Creative Commons Attribution-ShareAlike 3.0 Unported
+  https://creativecommons.org/licenses/by-sa/3.0/
+  Changes: resized to 500 px wide by Wikimedia Commons
+
+Dazu Rock Carvings (chongqing.jpg)
+  Title: Dazu 2007 685 full view.jpg
+  Credit: G41rn8
+  Source: https://commons.wikimedia.org/wiki/File:Dazu_2007_685_full_view.jpg
+  License: Creative Commons Attribution-ShareAlike 4.0 International
+  https://creativecommons.org/licenses/by-sa/4.0/
+  Changes: resized to 500 px wide by Wikimedia Commons
+
+Fujian Tulou (fujian.jpg)
+  Title: Three round, one oval, one square (16831811084).jpg
+  Credit: Scott Edmunds
+  Source: https://commons.wikimedia.org/wiki/File:Three_round,_one_oval,_one_square_(16831811084).jpg
+  Original page: https://www.flickr.com/photos/30557460@N05/16831811084/
+  License: Creative Commons Attribution 2.0 Generic
+  https://creativecommons.org/licenses/by/2.0/
+  Changes: resized to 500 px wide by Wikimedia Commons
+
+Mogao Caves (gansu.jpg)
+  Title: Jiucenglou of Mogao Caves.jpg
+  Credit: 慕尼黑啤酒
+  Source: https://commons.wikimedia.org/wiki/File:Jiucenglou_of_Mogao_Caves.jpg
+  License: Creative Commons Attribution-ShareAlike 3.0 Unported
+  https://creativecommons.org/licenses/by-sa/3.0/
+  Changes: resized to 500 px wide by Wikimedia Commons
+
+Kaiping Diaolou (guangdong.jpg)
+  Title: Jinjiangli 0004.jpg
+  Credit: Stefan Fussan
+  Source: https://commons.wikimedia.org/wiki/File:Jinjiangli_0004.jpg
+  Notice embedded in file: Stefan Fussan (www.fussan-arts.de)
+  License: Creative Commons Attribution-ShareAlike 3.0 Unported
+  https://creativecommons.org/licenses/by-sa/3.0/
+  Changes: resized to 500 px wide by Wikimedia Commons
+
+Elephant Trunk Hill (guangxi.jpg)
+  Title: Xiangshan Scenic Area 89468-Guilin (31130832628).jpg
+  Credit: xiquinhosilva
+  Source: https://commons.wikimedia.org/wiki/File:Xiangshan_Scenic_Area_89468-Guilin_(31130832628).jpg
+  Original page: https://www.flickr.com/photos/xiquinho/31130832628/
+  Notice embedded in file: © Xiquinho Silva
+  License: Creative Commons Attribution 2.0 Generic
+  https://creativecommons.org/licenses/by/2.0/
+  Changes: resized to 500 px wide by Wikimedia Commons
+
+Mount Fanjing (guizhou.jpg)
+  Title: Jinding, Mount Fanjing, 31 March 2020h.jpg
+  Credit: Huangdan2060
+  Source: https://commons.wikimedia.org/wiki/File:Jinding,_Mount_Fanjing,_31_March_2020h.jpg
+  License: Creative Commons Attribution 3.0 Unported
+  https://creativecommons.org/licenses/by/3.0/
+  Changes: resized to 500 px wide by Wikimedia Commons
+
+Qixianling (hainan.jpg)
+  Title: Baoting Li and Miao Autonomous County 1.jpg
+  Credit: Anna Frodesiak
+  Source: https://commons.wikimedia.org/wiki/File:Baoting_Li_and_Miao_Autonomous_County_1.jpg
+  License: Released into the public domain by the uploader (Commons PD-self statement)
+  Changes: resized to 500 px wide by Wikimedia Commons
+
+Chengde Mountain Resort (hebei.jpg)
+  Title: Chengde Mountain Resort 22944-Chengde (44830038471).jpg
+  Credit: xiquinhosilva
+  Source: https://commons.wikimedia.org/wiki/File:Chengde_Mountain_Resort_22944-Chengde_(44830038471).jpg
+  Original page: https://www.flickr.com/photos/xiquinho/44830038471/
+  Notice embedded in file: © Xiquinho Silva
+  License: Creative Commons Attribution 2.0 Generic
+  https://creativecommons.org/licenses/by/2.0/
+  Changes: resized to 500 px wide by Wikimedia Commons
+
+Saint Sophia Cathedral (heilongjiang.jpg)
+  Title: West facade of St. Sophia Cathedral, Harbin (20230721150450).jpg
+  Credit: N509FZ
+  Source: https://commons.wikimedia.org/wiki/File:West_facade_of_St._Sophia_Cathedral,_Harbin_(20230721150450).jpg
+  License: Creative Commons Attribution-ShareAlike 4.0 International
+  https://creativecommons.org/licenses/by-sa/4.0/
+  Changes: resized to 500 px wide by Wikimedia Commons
+
+Longmen Grottoes (henan.jpg)
+  Title: 27427-Luoyang (49067744628).jpg
+  Credit: xiquinhosilva
+  Source: https://commons.wikimedia.org/wiki/File:27427-Luoyang_(49067744628).jpg
+  Original page: https://www.flickr.com/photos/xiquinho/49067744628/
+  License: Creative Commons Attribution 2.0 Generic
+  https://creativecommons.org/licenses/by/2.0/
+  Changes: resized to 500 px wide by Wikimedia Commons
+
+Tian Tan Buddha (hong-kong.jpg)
+  Title: Tian Tan Buddha 2023081302.jpg
+  Credit: Huangdan2060
+  Source: https://commons.wikimedia.org/wiki/File:Tian_Tan_Buddha_2023081302.jpg
+  License: Creative Commons Attribution 4.0 International
+  https://creativecommons.org/licenses/by/4.0/
+  Changes: resized to 500 px wide by Wikimedia Commons
+
+Wudang Mountains (hubei.jpg)
+  Title: Wudang Mountain (54131425234).jpg
+  Credit: xiquinhosilva
+  Source: https://commons.wikimedia.org/wiki/File:Wudang_Mountain_(54131425234).jpg
+  Original page: https://www.flickr.com/photos/xiquinho/54131425234/
+  Notice embedded in file: © Xiquinho Silva
+  License: Creative Commons Attribution 2.0 Generic
+  https://creativecommons.org/licenses/by/2.0/
+  Changes: resized to 500 px wide by Wikimedia Commons
+
+Wulingyuan sandstone pillars (hunan.jpg)
+  Title: 1 tianzishan wulingyuan zhangjiajie 2012.jpg
+  Credit: chensiyuan
+  Source: https://commons.wikimedia.org/wiki/File:1_tianzishan_wulingyuan_zhangjiajie_2012.jpg
+  License: Creative Commons Attribution-ShareAlike 4.0 International
+  https://creativecommons.org/licenses/by-sa/4.0/
+  Changes: resized to 500 px wide by Wikimedia Commons
+
+Site of Xanadu (inner-mongolia.jpg)
+  Title: Xanadu (54565697120).jpg
+  Credit: xiquinhosilva
+  Source: https://commons.wikimedia.org/wiki/File:Xanadu_(54565697120).jpg
+  Original page: https://www.flickr.com/photos/xiquinho/54565697120/
+  Notice embedded in file: © Xiquinho Silva
+  License: Creative Commons Attribution 2.0 Generic
+  https://creativecommons.org/licenses/by/2.0/
+  Changes: resized to 500 px wide by Wikimedia Commons
+
+Classical Gardens of Suzhou (jiangsu.jpg)
+  Title: 20240203 Lingering Garden 09.jpg
+  Credit: Windmemories
+  Source: https://commons.wikimedia.org/wiki/File:20240203_Lingering_Garden_09.jpg
+  License: Creative Commons Attribution-ShareAlike 4.0 International
+  https://creativecommons.org/licenses/by-sa/4.0/
+  Changes: resized to 500 px wide by Wikimedia Commons
+
+Mount Lu (jiangxi.jpg)
+  Title: 16137-Lushan (31834519847).jpg
+  Credit: xiquinhosilva
+  Source: https://commons.wikimedia.org/wiki/File:16137-Lushan_(31834519847).jpg
+  Original page: https://www.flickr.com/photos/xiquinho/31834519847/
+  Notice embedded in file: © Xiquinho Silva
+  License: Creative Commons Attribution 2.0 Generic
+  https://creativecommons.org/licenses/by/2.0/
+  Changes: resized to 500 px wide by Wikimedia Commons
+
+Heavenly Lake of Changbai Mountain (jilin.jpg)
+  Title: 从长白山西坡看天池-2017-08-24 1.jpg
+  Credit: Antigng
+  Source: https://commons.wikimedia.org/wiki/File:%E4%BB%8E%E9%95%BF%E7%99%BD%E5%B1%B1%E8%A5%BF%E5%9D%A1%E7%9C%8B%E5%A4%A9%E6%B1%A0-2017-08-24_1.jpg
+  License: Creative Commons Attribution-ShareAlike 4.0 International
+  https://creativecommons.org/licenses/by-sa/4.0/
+  Changes: resized to 500 px wide by Wikimedia Commons
+
+Shenyang Imperial Palace (liaoning.jpg)
+  Title: Mukden Palace drone view 5 (cropped & rotated).jpg
+  Credit: Techyan
+  Source: https://commons.wikimedia.org/wiki/File:Mukden_Palace_drone_view_5_(cropped_%26_rotated).jpg
+  License: Creative Commons Attribution-ShareAlike 4.0 International
+  https://creativecommons.org/licenses/by-sa/4.0/
+  Changes: cropped and rotated by the creator, then resized to 500 px wide by
+  Wikimedia Commons
+
+Ruins of St. Paul’s (macau.jpg)
+  Title: 大三巴牌坊.jpg
+  Credit: GG001213
+  Source: https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E4%B8%89%E5%B7%B4%E7%89%8C%E5%9D%8A.jpg
+  License: Creative Commons CC0 1.0 Universal
+  https://creativecommons.org/publicdomain/zero/1.0/
+  Changes: resized to 500 px wide by Wikimedia Commons
+
+Xixia Imperial Tombs (ningxia.jpg)
+  Title: Xi Xia Imperial Tombs (54154641924).jpg
+  Credit: xiquinhosilva
+  Source: https://commons.wikimedia.org/wiki/File:Xi_Xia_Imperial_Tombs_(54154641924).jpg
+  Original page: https://www.flickr.com/photos/xiquinho/54154641924/
+  Notice embedded in file: © Xiquinho Silva
+  License: Creative Commons Attribution 2.0 Generic
+  https://creativecommons.org/licenses/by/2.0/
+  Changes: resized to 500 px wide by Wikimedia Commons
+
+Hoh Xil (qinghai.jpg)
+  Title: Hoh Xil.jpg
+  Credit: 始见
+  Source: https://commons.wikimedia.org/wiki/File:Hoh_Xil.jpg
+  Original page: https://cc.nphoto.net/view/2008/12566.shtml
+  License: Creative Commons Attribution 2.5 China Mainland
+  https://creativecommons.org/licenses/by/2.5/cn/
+  Changes: resized to 500 px wide by Wikimedia Commons
+
+Terracotta Army (shaanxi.jpg)
+  Title: 51714-Terracota-Army.jpg
+  Credit: xiquinhosilva
+  Source: https://commons.wikimedia.org/wiki/File:51714-Terracota-Army.jpg
+  Original page: https://www.flickr.com/photos/xiquinho/27718581472/in/album-72157669496699682/
+  Notice embedded in file: © Xiquinho Silva
+  License: Creative Commons Attribution 2.0 Generic
+  https://creativecommons.org/licenses/by/2.0/
+  Changes: resized to 500 px wide by Wikimedia Commons
+
+Mount Tai (shandong.jpg)
+  Title: 50304-Taishan (49055660366).jpg
+  Credit: xiquinhosilva
+  Source: https://commons.wikimedia.org/wiki/File:50304-Taishan_(49055660366).jpg
+  Original page: https://www.flickr.com/photos/xiquinho/49055660366/
+  Notice embedded in file: © Xiquinho Silva
+  License: Creative Commons Attribution 2.0 Generic
+  https://creativecommons.org/licenses/by/2.0/
+  Changes: resized to 500 px wide by Wikimedia Commons
+
+Oriental Pearl Tower (shanghai.jpg)
+  Title: 2014.11.16.144847 Oriental Pearl Tower Shanghai.jpg
+  Credit: Hermann Luyken
+  Source: https://commons.wikimedia.org/wiki/File:2014.11.16.144847_Oriental_Pearl_Tower_Shanghai.jpg
+  Notice embedded in file: Hermann Luyken
+  License: Creative Commons CC0 1.0 Universal
+  https://creativecommons.org/publicdomain/zero/1.0/
+  Changes: resized to 500 px wide by Wikimedia Commons
+
+Ancient City of Pingyao (shanxi.jpg)
+  Title: Pingyao Shilou 2013.08.25 07-01-33.jpg
+  Credit: Zhangzhugang
+  Source: https://commons.wikimedia.org/wiki/File:Pingyao_Shilou_2013.08.25_07-01-33.jpg
+  Notice embedded in file: Zhangzhugang
+  License: Creative Commons Attribution-ShareAlike 3.0 Unported
+  https://creativecommons.org/licenses/by-sa/3.0/
+  Changes: resized to 500 px wide by Wikimedia Commons
+
+Jiuzhaigou Valley (sichuan.jpg)
+  Title: 1 jiuzhaigou valley wu hua hai 2011b.jpg
+  Credit: Chensiyuan
+  Source: https://commons.wikimedia.org/wiki/File:1_jiuzhaigou_valley_wu_hua_hai_2011b.jpg
+  License: Creative Commons Attribution-ShareAlike 4.0 International
+  https://creativecommons.org/licenses/by-sa/4.0/
+  Changes: resized to 500 px wide by Wikimedia Commons
+
+Taipei 101 (taiwan.jpg)
+  Title: Taipei Taiwan Taipei-101-Tower-01.jpg
+  Credit: Photo by CEphoto, Uwe Aranas
+  Source: https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Taipei-101-Tower-01.jpg
+  Notice embedded in file: © CEphoto, Uwe Aranas / CC-BY-SA-3.0
+  License: Creative Commons Attribution-ShareAlike 3.0 Unported
+  https://creativecommons.org/licenses/by-sa/3.0/
+  Changes: resized to 500 px wide by Wikimedia Commons
+
+Tianjin Ancient Culture Street (tianjin.jpg)
+  Title: Tianjin Guwenhua Jie-20150522-RM-121846.jpg
+  Credit: Reinhold Möller (Ermell)
+  Source: https://commons.wikimedia.org/wiki/File:Tianjin_Guwenhua_Jie-20150522-RM-121846.jpg
+  Notice embedded in file: CC-BY-SA
+  License: Creative Commons Attribution-ShareAlike 4.0 International
+  https://creativecommons.org/licenses/by-sa/4.0/
+  Changes: resized to 500 px wide by Wikimedia Commons
+
+Potala Palace (tibet.jpg)
+  Title: Potala.jpg
+  Credit: Ondřej Žváček
+  Source: https://commons.wikimedia.org/wiki/File:Potala.jpg
+  License: Creative Commons Attribution 2.5 Generic
+  https://creativecommons.org/licenses/by/2.5/
+  Changes: resized to 500 px wide by Wikimedia Commons
+
+Jiaohe Ruins (xinjiang.jpg)
+  Title: Turpan-jiaohe-ruinas-d28.jpg
+  Credit: Colegota
+  Source: https://commons.wikimedia.org/wiki/File:Turpan-jiaohe-ruinas-d28.jpg
+  License: Creative Commons Attribution-ShareAlike 2.5 Spain
+  https://creativecommons.org/licenses/by-sa/2.5/es/
+  Changes: resized to 500 px wide by Wikimedia Commons
+
+Shilin Stone Forest (yunnan.jpg)
+  Title: 20260222 Big Stone Forest 02.jpg
+  Credit: Ngguls
+  Source: https://commons.wikimedia.org/wiki/File:20260222_Big_Stone_Forest_02.jpg
+  License: Creative Commons Attribution-ShareAlike 4.0 International
+  https://creativecommons.org/licenses/by-sa/4.0/
+  Changes: resized to 500 px wide by Wikimedia Commons
+
+West Lake (zhejiang.jpg)
+  Title: West Lake, Hangzhou 2025.jpg
+  Credit: Takashishin
+  Source: https://commons.wikimedia.org/wiki/File:West_Lake,_Hangzhou_2025.jpg
+  License: Creative Commons Attribution 4.0 International
+  https://creativecommons.org/licenses/by/4.0/
+  Changes: resized to 500 px wide by Wikimedia Commons
+
+
+2. CENSUS DATA
+
+Selected 2020 mainland city and district populations in data/trivia.js
+match the China Census dataset by Lei Dong.
+https://github.com/leiii/census/tree/0ba0f1efae092f4aa6569ef38e53b3bb4d2f0087/data/census
+
+MIT License
+
+Copyright (c) 2022 Lei Dong
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+3. MAP DATA
+
+Made with Natural Earth. Free vector and raster map data @ naturalearthdata.com.
+Outlines in data/provinces.js were simplified and reprojected.
+Natural Earth states that its data is in the public domain and that credit is
+not required: https://www.naturalearthdata.com/about/terms-of-use/
+
+
+4. FONTS
+
+DM Sans v17
+Copyright 2014 The DM Sans Project Authors
+(https://github.com/googlefonts/dm-fonts)
+License: SIL Open Font License 1.1, in assets/fonts/DM-Sans-OFL.txt
+
+Instrument Serif v5
+Copyright 2022 The Instrument Serif Project Authors
+(https://github.com/Instrument/instrument-serif)
+License: SIL Open Font License 1.1, in assets/fonts/Instrument-Serif-OFL.txt
+
+The WOFF2 files in assets/fonts/ are the subsets served by Google Fonts.
+Provincele did not change them.
+
+
+5. WORKS SHOWN IN PHOTOGRAPHS
+
+These credits identify works shown in three photographs. They are separate from
+the photographer credits and photo licenses in section 1. They do not state who
+owns rights in the works, or that any permission has been given.
+
+Tian Tan Buddha, Hong Kong
+  Shown in: assets/landmarks/hong-kong.jpg
+  Statue model: Hou Jinhui, Guangzhou Institute of Fine Arts
+  Note: Po Lin Monastery credits Hou with the plaster model. It also mentions a
+  separate artist for the conceptual design, without giving a name.
+  Source: https://www.plm.org.hk/eng/buddha.php
+
+Taipei 101, Taipei
+  Shown in: assets/landmarks/taiwan.jpg
+  Architect: C.Y. Lee & Partners
+  Note: This credit comes from an industry building database. It was not
+  confirmed with the building's owner or the architect.
+  Source: https://www.skyscrapercenter.com/building/taipei-101/117
+
+Oriental Pearl Tower, Shanghai
+  Shown in: assets/landmarks/shanghai.jpg
+  Design: East China Architectural Design Institute
+  Chief designer: Jiang Huancheng
+  Note: In a 2018 interview, Jiang is introduced as chief designer and describes
+  the design as the institute's collective work. This was not confirmed with
+  the institute or the tower's owner.
+  Source: https://news.sina.cn/gn/2018-11-02/detail-ifxeuwwt0425716.d.html?vt=4
